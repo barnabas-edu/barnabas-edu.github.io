@@ -178,6 +178,28 @@
 		--pointer: url(/tanitas/Cursors/W95/Cursor_15.cur), pointer;
 		--font: Windows;
 	}
+	[data-color-theme="chem"][data-mode="light"] {
+		--primary-color: #ac57ef;
+		--primary-hover: #945fbd;
+		--header-bg: #8316d9;
+		--card-bg: #f0eaf5;
+		--active-bg: #d3c5dd;
+		--border-color: #b092c7;
+		--font: Chem-serif;
+	}
+	[data-color-theme="chem"][data-mode="dark"] {
+		--bg-color: #19042a;
+		--primary-color: #c694ed;
+    	--primary-hover: #a65ddf;
+		--card-bg: #280641;
+		--border-color: #63278f;
+		--header-bg: #4a1c6d;
+		--text-color: #ebe2f1;
+		--popup-bg: #23182b;
+    	--popup-shadow: 0 8px 24px #36005f66;
+    	--active-bg: #352d3b;
+		--font: Chem-serif;
+	}
 
 a, button,.nav__link,.nav__logo, /* ... a többi fenti elem ... */ {
   cursor: var(--pointer);
