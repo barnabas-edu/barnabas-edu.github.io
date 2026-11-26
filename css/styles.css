@@ -2,6 +2,48 @@
 @import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap');
 @font-face {font-family: Windows; src: url(/tanitas/fonts/WindowsRegular.ttf);}
 
+/*=============== ITC Benguiat FONTS ===============*/
+@font-face {
+	font-family: Chem-serif;
+	src: url(/fonts/ITC%20Benguiat%20Gothic/ITC-Benguiat-Gothic_Book.woff2);
+	font-weight: 400;
+}
+@font-face {
+	font-family: Chem-serif;
+	src: url(/fonts/ITC%20Benguiat%20Gothic/ITC-Benguiat-Gothic_Medium.woff2);
+	font-weight: 500;
+}
+@font-face {
+	font-family: Chem-serif;
+	src: url(/fonts/ITC%20Benguiat%20Gothic/ITC-Benguiat-Gothic_Bold.woff2);
+	font-weight: 700;
+}
+@font-face {
+	font-family: Chem-serif;
+	src: url(/fonts/ITC%20Benguiat%20Gothic/ITC-Benguiat-Gothic_Heavy.woff2);
+	font-weight: 900;
+}
+@font-face {
+	font-family: Chem-serif;
+	src: url(/fonts/ITC%20Benguiat%20Gothic/ITC-Benguiat-Gothic_Medium.woff2);
+	font-weight: 500;
+}
+@font-face {
+	font-family: Chem-sans;
+	src: url(fonts/ITC%20Benguiat%20STD/ITC-Benguiat_Book.woff2);
+	font-weight: 400;
+}
+@font-face {
+	font-family: Chem-sans;
+	src: url(fonts/ITC%20Benguiat%20STD/ITC-Benguiat_Medium.woff2);
+	font-weight: 500;
+}
+@font-face {
+	font-family: Chem-sans;
+	src: url(fonts/ITC%20Benguiat%20STD/ITC-Benguiat_Bold.woff2);
+	font-weight: 700;
+}
+
 /* ===== CSS VÁLTOZÓK themes ===== */
 :root,
     [data-color-theme="default"][data-mode="light"] {
