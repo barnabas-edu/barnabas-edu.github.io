@@ -516,13 +516,21 @@ transition: all 0.2s;
 }
 
 .color-option[data-color="default"] {
-	background: linear-gradient(135deg, #0d6efd 50%, #1a1a1a 50%);
+	background: linear-gradient(135deg, #1658ae 50%, #1a1a1a 50%);
 }
 .color-option[data-color="blue"] {
 	background: #1976d2;
 }
 .color-option[data-color="green"] {
 	background: #2e7d32;
+}
+
+.color-option[data-color="retro"] {
+	background: #c0c0c0;
+}
+
+.color-option[data-color="chem"] {
+	background: #8316d9;
 }
 
 
