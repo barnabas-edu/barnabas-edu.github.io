@@ -44,7 +44,7 @@
   document.querySelectorAll("nav a").forEach(link => {
     const target = link.getAttribute("href").split("/").pop();
     if (target === current) {
-      link.classList.add("nav__link:active");
+      link.classList.add("active");
     }
   });
 </script>
