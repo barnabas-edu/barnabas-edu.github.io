@@ -57,6 +57,11 @@ class MyHeader extends HTMLElement {
                 <span class="color-option" data-color="default" title="Alapértelmezett"></span>
                 <span class="color-option" data-color="blue" title="Kék"></span>
                 <span class="color-option" data-color="green" title="Zöld"></span>
+		<!-- Teszt -->
+			</div>
+			<div class="section-title" style="text-align: center">Speciális</div>
+            <div style="display: flex; align-items: center; justify-content: center; gap: 0.5rem;" id="colorOptions">
+		<!-- Teszt vége-->
 				<span class="color-option" data-color="retro" title="Valami"></span>
 				<span class="color-option" data-color="chem" title="Kémia"></span>
             </div>
