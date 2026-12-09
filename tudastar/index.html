@@ -24,22 +24,26 @@
 <script src="/js/headerFooterManager.js"></script>
 	<my-header></my-header>
 <main>
-<h1>Tananyagok</h1>
-<p>Itt témakörönként hasznos segédletek találhatóak, viszont <a href="/tankonyvek.html">erre</a> vannak hasznos tankönyvek is.</p>
-<div class="card-container">
-  <div class="card">
-    <h2>Matematika</h2>
-    <p>- algebra<br>- geometria<br>- függvények</p>
-    <button class="btn">Tovább...</button>
-  </div>
-  <div class="card">
-    <h3>Kémia</h3>
-    <p>Általános kémia<br>Szervetlen kémia<br>Szerves kémia</p>
-  </div>
-</div>
+<section class="hero"><div><h1>Tananyagok</h1> <form class="search" role="search"><input type="search" placeholder="Keresés…" aria-label="Keresés" autocomplete="off" aria-controls="res"><ul class="results" id="res" hidden></ul></form> <p>Leckék, magyarázatok és gyakorló feladatok tantárgyak szerint rendezve. Keress a fenti keresőben, vagy böngészd végig a tantárgyakat.</p>
+<ul class="actions"><li><a class="btn" href="#tantargyak">Böngészés tantárgyak szerint</a></li><li><a class="btn ghost" href="#legujabb">Legújabb leckék</a></li></ul></div></section>
+<main class="home">
+<h2 id="tantargyak">Tantárgyak</h2>
+<p class="sub-h">Válassz tantárgyat, és nézd meg az összes leckét.</p>
+<div class="subjects" id="subjects"></div>
+<h2 id="legujabb">Legújabb leckék</h2>
+<p class="sub-h">Frissen felkerült anyagok.</p>
+<ul class="latest" id="latest"></ul>
+<h2>Évfolyam szerint</h2>
+<div class="pills" id="grades"></div>
+<div class="cta"><div><b>Gyakorló feladatsorok</b><p>Ellenőrizd, mennyire sikerült a tananyag.</p></div><a class="btn" href="lista.html?c=Feladatok">Feladatok megnyitása</a></div>
 </main>
 	</div>
 	<!-- <script src="theme-switcher.js"></script> -->
 	<script src="/js/theme-switcher.js"></script>
+	
+<script src="/js/menu.js" defer></script>
+<script src="/js/config.js" defer></script>
+<script src="/js/demo-posts.js" defer></script>
+<script src="/js/tudastar.js" defer></script>
 </body>
 </html>
